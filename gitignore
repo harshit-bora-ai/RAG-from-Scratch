@@ -1,0 +1,18 @@
+# Secrets: never commit your API key
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated index (rebuild it from docs/)
+index/
+*.npy
+*.pkl
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

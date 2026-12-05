@@ -1,0 +1,7 @@
+# Day 4: loading and chunking
+pypdf>=4.0          # reading .pdf files in loader.py
+
+# Later days: embeddings, index, LLM
+openai>=1.40        # embeddings + chat completions
+numpy>=1.26         # cosine similarity over the saved index
+python-dotenv>=1.0  # loads OPENAI_API_KEY from .env
