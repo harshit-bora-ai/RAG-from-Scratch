@@ -12,8 +12,8 @@ SUPPORTED = {".md", ".txt", ".pdf"}
 
 
 def read_text_file(path: Path) -> str:
-    # utf-8 so the rupee sign (₹) and other non-ASCII characters survive
-    return path.read_text(encoding="utf-8")
+        # utf-8-sig also strips the hidden BOM that some Windows editors add
+    return path.read_text(encoding="utf-8-sig")
 
 
 def read_pdf_file(path: Path) -> str:
