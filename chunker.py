@@ -85,6 +85,8 @@ def overlap_tail(text: str, max_chars: int) -> str:
 
 
 def chunk_text(text: str, size: int = CHUNK_SIZE, overlap: int = OVERLAP) -> list[str]:
+      if size <= 0 or not 0 <= overlap < size:
+        raise ValueError("size must be positive and overlap between 0 and size - 1")
     # Step 1: paragraphs, with any oversized paragraph split into pieces
     pieces = []
     for paragraph in split_paragraphs(text):
