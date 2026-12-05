@@ -129,6 +129,8 @@ if __name__ == "__main__":
     from loader import load_documents
 
     chunks = chunk_documents(load_documents("docs"))
+      if not chunks:
+        raise SystemExit("No documents found in docs/")
     print(f"{len(chunks)} chunks, longest is {max(len(c['text']) for c in chunks)} characters\n")
 
     # Show the first two chunks of one file, to see the overlap
